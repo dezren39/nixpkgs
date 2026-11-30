@@ -63,11 +63,11 @@
     "gravatar-url": "3.1.0",
     "intl": "1.2.5",
     "lodash": "4.17.21",
-    "next": "12.3.4",
+    "next": "15.5.29",
     "node-cache": "5.1.2",
     "node-gyp": "9.3.1",
     "node-schedule": "2.1.1",
-    "nodemailer": "6.9.1",
+    "nodemailer": "10.1.4",
     "openpgp": "5.7.0",
     "plex-api": "5.3.2",
     "pug": "3.0.2",
@@ -99,7 +99,7 @@
     "xml2js": "0.4.23",
     "yamljs": "0.3.0",
     "yup": "0.32.11",
-    "zod": "3.20.6"
+    "zod": "4.6.6"
   },
   "devDependencies": {
     "@babel/cli": "7.21.0",
